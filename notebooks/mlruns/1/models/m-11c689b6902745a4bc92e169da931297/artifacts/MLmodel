@@ -1,0 +1,20 @@
+artifact_path: file:c:/Users/titao/Desktop/NextGenDev/IA_Deepp_learning/notebooks/mlruns/1/models/m-11c689b6902745a4bc92e169da931297/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.14.0
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.13.5
+mlflow_version: 3.11.1
+model_id: m-11c689b6902745a4bc92e169da931297
+model_size_bytes: 213992
+model_uuid: m-11c689b6902745a4bc92e169da931297
+prompts: null
+run_id: fc70f7914f7046bcbbf26f37554c8762
+utc_time_created: '2026-04-14 00:48:48.767922'
